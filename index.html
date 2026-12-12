@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="pillowfort:mobile-ready" content="true">
+  <title>The Interview</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      width: 100vw;
+      height: 100dvh;
+      overflow: hidden;
+      background: #0b0b14;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #stage-wrap {
+      position: relative;
+      width: 100vw;
+      height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #0b0b14;
+    }
+    #game-canvas {
+      display: block;
+      image-rendering: -moz-crisp-edges;
+      image-rendering: -webkit-crisp-edges;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      touch-action: none;
+      cursor: pointer;
+    }
+  
+    #behind-btn {
+      position: fixed;
+      left: 50%;
+      bottom: 7vh;
+      transform: translateX(-50%);
+      padding: 10px 18px;
+      font: 700 13px/1 ui-monospace, Menlo, Consolas, monospace;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: #f2e9d0;
+      background: #1a1a2e;
+      border: 2px solid #f2e9d0;
+      text-decoration: none;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 1.2s;
+      z-index: 10;
+    }
+    #behind-btn.show { opacity: 1; pointer-events: auto; }
+    #behind-btn:hover { color: #ff6fae; border-color: #ff6fae; }
+  </style>
+</head>
+<body>
+  <div id="stage-wrap">
+    <canvas id="game-canvas" width="320" height="180"></canvas>
+  </div>
+  <script src="dist/bundle.js"></script>
+  <a id="behind-btn" href="behind.html">Behind the interview</a>
+  <script>
+    // Show the button once the game reaches its black ending screen.
+    setInterval(function () {
+      var btn = document.getElementById('behind-btn');
+      var s = window.game && window.game.state && window.game.state.screen;
+      btn.classList.toggle('show', s === 'gameover');
+    }, 400);
+  </script>
+</body>
+</html>
