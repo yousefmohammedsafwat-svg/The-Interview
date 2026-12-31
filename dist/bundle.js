@@ -1289,7 +1289,7 @@
     {
       id: "a1_08",
       speaker: "Interviewer",
-      text: "And why do you want to join Kijamii, and why this role in particular?",
+      text: "And why do you want to join 16 Dash, and why this role in particular?",
       yousefPose: "seated_neutral",
       interviewerPose: "seated_neutral"
     },
@@ -1304,7 +1304,7 @@
     {
       id: "a1_10",
       speaker: "Yousef",
-      text: "I think Kijamii's values and culture align with mine to a big extent, so I won't have much trouble settling in. And the way I see it, this role lets me work on different things, which is pretty much tailored to me.",
+      text: "I think 16 Dash's values and culture align with mine to a big extent, so I won't have much trouble settling in. And the way I see it, this role lets me work on different things, which is pretty much tailored to me.",
       yousefPose: "seated_neutral",
       interviewerPose: "seated_neutral"
     },
@@ -1496,7 +1496,7 @@
   var FINAL_LINE = {
     id: "a3_final",
     speaker: "Yousef",
-    text: "What do **YOU** think of all this, Engy?",
+    text: "What do **YOU** think of all this, Abdulrahman?",
     yousefPose: "facing_camera",
     interviewerPose: "seated_surprised"
   };
@@ -2838,7 +2838,7 @@
         align: "center",
         shadowColor: PAL.nearBlack
       });
-      drawPixelText(ctx, "KIJAMII  -  12:00 PM", 160, by + 27, PAL.textCream, {
+      drawPixelText(ctx, "16 Dash  -  12:00 PM", 160, by + 27, PAL.textCream, {
         align: "center"
       });
       const s = this.startBtn;
